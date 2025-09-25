@@ -6,3 +6,4 @@
     * Set to default settings
 * Open latest report.txt
 * Open latest msg_log.txt
+* Extract info from functions.xml for manuals
