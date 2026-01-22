@@ -11,5 +11,8 @@
 General notes:
 * Tab style app layout
     * Tab for folder renaming
-    * Tab for setting params etc
+    * Tab for setting params, license, etc
         * Check boxes for what to change and in which installs
+* Add an install folder
+    * Log file to be written to when things happen (or don't)
+    * Folder for storing pre installed license files
