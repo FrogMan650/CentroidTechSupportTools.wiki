@@ -7,3 +7,9 @@
 * Open latest report.txt
 * Open latest msg_log.txt
 * Extract info from functions.xml for manuals
+
+General notes:
+* Tab style app layout
+    * Tab for folder renaming
+    * Tab for setting params etc
+        * Check boxes for what to change and in which installs
