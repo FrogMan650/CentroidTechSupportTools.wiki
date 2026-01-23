@@ -13,8 +13,8 @@
 
 General notes:
 * Tab style app layout
-    * Tab for folder renaming
-    * Tab for setting params, license, etc
+    * Folder renaming
+    * Setting params, license, etc
         * Check boxes for what to change and in which installs
     * CNC12 directory manager (might replace renamer)
         * Similar to the Avid profile manager
