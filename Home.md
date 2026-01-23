@@ -7,6 +7,7 @@
     * Axis labels
     * Disable config password
     * Install license (5.30 and 5.40 options)
+* Display the current cncm, cnct, etc info
 * Open latest report.txt
 * Open latest msg_log.txt
 * Extract info from functions.xml for manuals
