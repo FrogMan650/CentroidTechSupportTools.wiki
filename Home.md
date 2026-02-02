@@ -21,6 +21,7 @@ General notes:
         * ~Similar to the Avid profile manager~
         * ~Find any folders on C: drive containing cncm, cnct, etc and import into a list~
         * ~Folders will need to be renamed to work properly (can't just launch exe)~
+        * ~Add filters for board and machine type~
 * Add an install folder
     * ~Log file to be written to when things happen (or don't)~
     * Folder for storing pre installed license files
